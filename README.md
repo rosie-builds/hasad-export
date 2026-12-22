@@ -8,7 +8,7 @@ grower-packer-exporter of citrus, dates, grapes and vegetables.
 
 ## Live
 
-- Site: https://hasad-export.vercel.app
+- Site: https://hasad-ruby.vercel.app
 
 ## What is in it
 
